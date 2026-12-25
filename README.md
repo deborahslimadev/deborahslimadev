@@ -46,7 +46,7 @@ A Power BI project exploring The Beatles' commercial success and cultural impact
 
 ### 🌎 Let's Connect
 
-[LinkedIn] https://www.linkedin.com/in/deborahslima/
+[LinkedIn](https://www.linkedin.com/in/deborahslima)
 
 📍 Based in Brazil | Open to international opportunities and relocation.
 
