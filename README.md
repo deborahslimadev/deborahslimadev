@@ -8,6 +8,14 @@ Throughout my career, I have worked with data extraction, transformation, organi
 
 I'm currently expanding my skills in Business Intelligence and developing personal projects focused on data analytics and storytelling.
 
+
+### 🧰 Tools & Technologies
+
+![Power BI](https://img.shields.io/badge/Power_BI-F1C40F?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ### 🛠️ Technical Skills
 
 - **Power BI:** Dashboard development, data visualization and DAX
