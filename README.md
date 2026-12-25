@@ -38,9 +38,15 @@ Currently expanding my knowledge in Python and strengthening my Power BI and dat
 
 ### 🚀 Featured Projects
 
-### 🎸 Beatles by Numbers: Here Comes the Data
+#### 🎸 Beatles by Numbers: Here Comes the Data
 
-An interactive Power BI dashboard exploring The Beatles' commercial success and cultural impact through data analysis and storytelling.
+An interactive Power BI dashboard exploring The Beatles' commercial success and cultural impact through data analysis, visualization and storytelling.
+
+**What you'll find:**
+- Commercial performance and music chart analysis.
+- Album certifications and industry recognition.
+- Cultural impact indicators.
+- Historical data storytelling.
 
 [📊 Explore the Project](https://github.com/deborahslimadev/power-bi-portfolio)
 
