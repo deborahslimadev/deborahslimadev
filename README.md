@@ -52,8 +52,7 @@ An interactive Power BI dashboard exploring The Beatles' commercial success and 
 - Cultural impact indicators.
 - Historical data storytelling.
 
-[📊 Explore the Project](https://github.com/deborahslimadev/power-bi-portfolio)
-
+[📊 Explore my Power BI Portfolio](https://github.com/deborahslimadev/power-bi-portfolio)
 
 *More projects coming soon!*
 
