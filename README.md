@@ -43,8 +43,9 @@ Currently expanding my knowledge in Python and strengthening my Power BI and dat
 An interactive Power BI dashboard exploring The Beatles' commercial success and cultural impact through data analysis, visualization and storytelling.
 
 <p align="center">
-  <img src="https://github.com/deborahslimadev/beatles-by-numbers/blob/main/images/Screenshot%202026-12-25%20170917.png" width="850" alt="Beatles by Numbers Power BI Dashboard"/>
+  <img src="https://github.com/deborahslimadev/beatles-by-numbers/blob/main/images/Beatles_capa.jpeg" width="850" alt="Beatles by Numbers Power BI Dashboard"/>
 </p>
+
 
 **What you'll find:**
 - Commercial performance and music chart analysis.
