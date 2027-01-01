@@ -53,7 +53,7 @@ An interactive Power BI dashboard exploring The Beatles' commercial success and 
 - Cultural impact indicators.
 - Historical data storytelling.
 
-## 📂 Meus projetos por área
+### 📂 Meus projetos por área
 
 | Área | Ferramentas | Projetos | Quantidade |
 |------|-------------|----------|------------|
