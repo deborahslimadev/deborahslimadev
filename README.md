@@ -39,10 +39,13 @@ Currently expanding my knowledge in Python and strengthening my Power BI and dat
 
 ### 📂 My Projects by Area
 
+> A full collection of my Power BI dashboards is available in [power-bi-portfolio](https://github.com/deborahslimadev/power-bi-portfolio).
+
 | Area | Tools | Projects | Count |
 |------|-------|----------|-------|
 | Data Visualization | Power BI | [Beatles by Numbers](https://github.com/deborahslimadev/beatles-by-numbers) · [Ticket Analytics Dashboard](https://github.com/deborahslimadev/ticket-analytics-dashboard) · [Dune Box Office Analysis](https://github.com/deborahslimadev/dune-box-office-analysis) | 3 |
 | Data Analysis | Python, pandas, matplotlib | [Hanson Discography Analysis](https://github.com/deborahslimadev/analise-discografia-hanson) | 1 |
+
 
 ### 🚀 Featured Projects
 
