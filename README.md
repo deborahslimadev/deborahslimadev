@@ -36,6 +36,14 @@ Currently expanding my knowledge in Python and strengthening my Power BI and dat
 - Data Quality
 - Reporting & Data Storytelling
 
+
+### 📂 My Projects by Area
+
+| Area | Tools | Projects | Count |
+|------|-------|----------|-------|
+| Data Visualization | Power BI | [Beatles by Numbers](https://github.com/deborahslimadev/beatles-by-numbers) · [Ticket Analytics Dashboard](https://github.com/deborahslimadev/ticket-analytics-dashboard) · [Dune Box Office Analysis](https://github.com/deborahslimadev/dune-box-office-analysis) | 3 |
+| Data Analysis | Python, pandas, matplotlib | [Hanson Discography Analysis](https://github.com/deborahslimadev/analise-discografia-hanson) | 1 |
+
 ### 🚀 Featured Projects
 
 #### 🎸 Beatles by Numbers: Here Comes the Data
@@ -53,12 +61,6 @@ An interactive Power BI dashboard exploring The Beatles' commercial success and 
 - Cultural impact indicators.
 - Historical data storytelling.
 
-### 📂 Meus projetos por área
-
-| Área | Ferramentas | Projetos | Quantidade |
-|------|-------------|----------|------------|
-| Visualização de dados | Power BI | [Beatles by Numbers](https://github.com/deborahslimadev/beatles-by-numbers) · [Ticket Analytics Dashboard](https://github.com/deborahslimadev/ticket-analytics-dashboard) · [Dune Box Office Analysis](https://github.com/deborahslimadev/dune-box-office-analysis) | 3 |
-| Análise de dados | Python, pandas, matplotlib | [Análise da discografia do Hanson](https://github.com/deborahslimadev/analise-discografia-hanson) | 1 |
 
 [📊 Explore my Power BI Portfolio](https://github.com/deborahslimadev/power-bi-portfolio)
 
